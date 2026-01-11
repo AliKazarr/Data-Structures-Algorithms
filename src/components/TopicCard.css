@@ -1,0 +1,41 @@
+.algo-card {
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.algo-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0, 123, 255, 0.15) !important;
+}
+
+.card-gradient-top {
+  height: 8px;
+  background: linear-gradient(90deg, #0dcaf0, #0d6efd);
+}
+
+.algo-title {
+  color: #2c3e50;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.algo-card:hover .algo-title {
+  color: #0d6efd;
+}
+
+.btn-custom-learn {
+  border-radius: 50px;
+  padding: 8px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  background: linear-gradient(45deg, #0dcaf0, #0d6efd);
+  border: none;
+}
+
+.btn-custom-learn:hover {
+  box-shadow: 0 5px 15px rgba(13, 110, 253, 0.4);
+  transform: scale(1.05);
+}
